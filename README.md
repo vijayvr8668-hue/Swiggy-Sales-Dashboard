@@ -11,3 +11,14 @@ This project analyzes Swiggy food-ordering sales data using Microsoft Excel. It 
 7. Food Category Analysis: Compared sales across different food categories and food types.
 8. Restaurant Analysis: Explored restaurant-wise and dish-wise sales information.
 
+
+## Why This Project Stands Out
+
+- **Real-World Dataset:** Works with a large food-ordering sales dataset containing 1,97,430 orders.
+- **Business KPI Analysis:** Calculates and presents important metrics such as Total Sales, Total Orders, Average Order Value, and Average Rating.
+- **Interactive Dashboard:** Uses Excel dashboard features to make data exploration easier.
+- **Multiple Analysis Dimensions:** Analyzes sales across locations, restaurants, food categories, and time periods.
+- **Data Visualization:** Uses Pivot Charts and visual summaries to communicate business insights.
+- **Practical Excel Skills:** Demonstrates hands-on knowledge of Pivot Tables, Pivot Charts, formulas, filters, and data analysis.
+- **Business Understanding:** Helps understand sales performance and customer ratings through data.
+
