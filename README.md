@@ -11,7 +11,6 @@ This project analyzes Swiggy food-ordering sales data using Microsoft Excel. It 
 7. **Food Category Analysis:** Compared sales across different food categories and food types.
 8. **Restaurant Analysis:** Explored restaurant-wise and dish-wise sales information.
 
-
 ## Why This Project Stands Out
 
 - **Real-World Dataset:** Works with a large food-ordering sales dataset containing 1,97,430 orders.
@@ -26,3 +25,12 @@ This project analyzes Swiggy food-ordering sales data using Microsoft Excel. It 
 **Data:** https://github.com/vijayvr8668-hue/Swiggy-Sales-Dashboard/blob/main/Swiggy%20Sales%20Data%20(1).xlsx
 
 **Image:** <img width="1328" height="671" alt="Screenshot 2026-12-17 145509" src="https://github.com/user-attachments/assets/6b94c51e-c428-4f52-90b0-ae708b2682cf" />
+
+
+## Feedback & Collaboration
+
+I welcome feedback and suggestions to improve this project.
+
+If you have any ideas, recommendations, or improvements related to the dashboard, data analysis, or Excel techniques, feel free to share them.
+
+Thank you for checking out my project!
