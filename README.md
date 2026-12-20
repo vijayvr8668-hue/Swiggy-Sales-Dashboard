@@ -22,3 +22,7 @@ This project analyzes Swiggy food-ordering sales data using Microsoft Excel. It 
 - **Practical Excel Skills:** Demonstrates hands-on knowledge of Pivot Tables, Pivot Charts, formulas, filters, and data analysis.
 - **Business Understanding:** Helps understand sales performance and customer ratings through data.
 
+## Repository Structure
+**Data:** https://github.com/vijayvr8668-hue/Swiggy-Sales-Dashboard/blob/main/Swiggy%20Sales%20Data%20(1).xlsx
+
+**Image:** <img width="1328" height="671" alt="Screenshot 2026-12-17 145509" src="https://github.com/user-attachments/assets/6b94c51e-c428-4f52-90b0-ae708b2682cf" />
